@@ -1,0 +1,14 @@
+
+program           ::= statement*
+statement         ::= variable_decl | expression_stmt | print_stmt
+
+variable_decl ::= ("let" | "var") IDENTIFIER ( "=" expression )? ";"
+
+
+print_stmt        ::= "print" "(" expression ")" ";"
+expression_stmt   ::= expression ";"
+
+expression        ::= term (("+" | "-") term)*
+term              ::= factor (("*" | "/") factor)*
+factor            ::= NUMBER | STRING | IDENTIFIER | "(" expression ")"
+ 

@@ -1,0 +1,1 @@
+/usr/bin/c++ CMakeFiles/xsa.dir/lexer/lexer.cpp.o CMakeFiles/xsa.dir/library/parser_word.cpp.o CMakeFiles/xsa.dir/main.cpp.o CMakeFiles/xsa.dir/parser/parser.cpp.o CMakeFiles/xsa.dir/tuto.cpp.o -o xsa 

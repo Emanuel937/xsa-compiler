@@ -1,0 +1,5 @@
+/home/hackerpi/Desktop/workspace/xsa-compiler/builder/CMakeFiles/edit_cache.dir
+/home/hackerpi/Desktop/workspace/xsa-compiler/builder/CMakeFiles/rebuild_cache.dir
+/home/hackerpi/Desktop/workspace/xsa-compiler/builder/src/CMakeFiles/xsa.dir
+/home/hackerpi/Desktop/workspace/xsa-compiler/builder/src/CMakeFiles/edit_cache.dir
+/home/hackerpi/Desktop/workspace/xsa-compiler/builder/src/CMakeFiles/rebuild_cache.dir
